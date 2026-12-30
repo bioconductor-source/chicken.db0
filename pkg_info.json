@@ -1,0 +1,8 @@
+{
+  "filename": "chicken.db0_3.22.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "chicken.db0",
+  "source_ver": "src/contrib/chicken.db0_3.22.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/chicken.db0_3.22.0.tar.gz",
+  "version": "3.22.0"
+}
